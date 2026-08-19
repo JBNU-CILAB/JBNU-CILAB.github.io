@@ -22,6 +22,7 @@ permalink: /publication/
         <p class="pub-title">
           {% if p.link and p.link != "" %}<a href="{{ p.link }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}
           {% if p.type %}<span class="pub-badge">{{ p.type }}</span>{% endif %}
+          {% if p.award and p.award != "" %}<span class="pub-award">🏆 {{ p.award }}</span>{% endif %}
         </p>
         <p class="pub-authors">
           {% assign parts = p.authors | split: "**" %}

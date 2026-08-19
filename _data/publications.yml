@@ -3,12 +3,14 @@
 # 저자 중 우리 연구실 인원은 **이름** 처럼 별표 2개로 감싸면 굵게 표시됩니다.
 # type: 국제저널 / 국제학술대회 / 국제워크숍 / 국내학술대회 / 국내저널
 # link: 논문 원문/DOI 링크 (없으면 빈 문자열 "")
+# award: 수상 내역 (선택 — 예: "우수논문상". 지정 시 🏆 뱃지로 표시)
 
 - title: "Native Stack 기반 웹어셈블리 인터프리터에서의 Tail Call Optimization 설계 및 구현"
   authors: "**양현성** and **박혁우**"
   venue: "한국정보과학회 2026 한국컴퓨터종합학술대회 논문집 (KCC 2026), pp. 1646–1648, Jun. 2026"
   year: 2026
   type: "국내학술대회"
+  award: "우수논문상"
   link: "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12929755"
 
 - title: "실시간 오디오 기반 스피커 분석 시스템의 저지연 시각화를 위한 출력 큐 병합 기법"
