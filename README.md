@@ -33,6 +33,15 @@ Most content lives in the `_data/` folder — edit those files only.
 
 Each file includes examples and comments — just copy an existing entry and change the values.
 
+### Email addresses
+To keep addresses away from spam harvesters, every `email:` value is stored encoded
+(reversed, then base64) instead of as plain text — never commit a plain address.
+
+```bash
+echo -n 'someone@example.com' | rev | base64   # encode → paste into the YAML
+echo -n '<encoded value>' | base64 -d | rev    # decode to double-check
+```
+
 ### Adding photos
 - Professor photo: place it in `assets/img/` and set `pi.photo` in `_config.yml`.
 - Member photos: place them in `assets/img/members/` and set each member's `photo:`.

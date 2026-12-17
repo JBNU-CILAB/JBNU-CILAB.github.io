@@ -17,12 +17,15 @@ lab:
   university: "전북대학교"
   department: "컴퓨터인공지능학부"
 
+# 이메일(email:) 값은 평문 대신 "뒤집은 뒤 base64" 로 인코딩해 넣습니다 (스팸 수집 방지).
+#   인코딩:  echo -n '주소' | rev | base64      확인:  echo -n '인코딩값' | base64 -d | rev
+
 # 지도교수
 pi:
   name_ko: "박혁우"
   name_en: "Hyukwoo Park"
   title: "조교수 (Assistant Professor)"
-  email: "hyukwoo.park@jbnu.ac.kr"
+  email: "cmsuY2EudW5iakBrcmFwLm9vd2t1eWg="
   photo: "professor.jpg"   # assets/img/ 안에 이미지 파일을 넣으세요
 
 # 연락처
@@ -30,7 +33,7 @@ contact:
   address_ko: "전라북도 전주시 덕진구 백제대로 567 전북대학교 공과대학 7호관 533호"
   address_detail: "컴퓨터인공지능학부 [54896]"
   phone: "(063) 270-3437"
-  email: "hyukwoo.park@jbnu.ac.kr"
+  email: "cmsuY2EudW5iakBrcmFwLm9vd2t1eWg="
 
 # 상단 네비게이션 메뉴 (순서대로 표시됩니다)
 nav:

@@ -2,6 +2,9 @@
 # 멤버를 추가하려면 아래 형식으로 항목을 복사해 붙여넣으세요.
 # group: phd / ms / undergrad / alumni 중 하나 (표시 구역이 나뉩니다)
 # name_en: 비워두면 영문명 줄이 표시되지 않습니다.
+# email: 평문 주소를 적지 말고 "뒤집은 뒤 base64" 로 인코딩한 값을 넣습니다 (스팸 수집 방지).
+#   인코딩:  echo -n '주소' | rev | base64
+#   확인:    echo -n '인코딩값' | base64 -d | rev
 # github / github_activity: 개인 GitHub ID와 활동 연동 여부.
 #   홈페이지에는 노출되지 않으며, 다른 레포에서 연동해 참조하는 데이터입니다.
 
@@ -17,7 +20,7 @@
 - name_ko: "권순범"
   name_en: ""
   group: ms
-  email: "cool5715@jbnu.ac.kr"
+  email: "cmsuY2EudW5iakA1MTc1bG9vYw=="
   interests: "웹 엔진, AI 활용 최적화"
   github: "kwonjeomsim"
   github_activity: true
@@ -26,7 +29,7 @@
 - name_ko: "권민석"
   name_en: ""
   group: undergrad
-  email: "seg082911@gmail.com"
+  email: "bW9jLmxpYW1nQDExOTI4MGdlcw=="
   interests: "LLM 응용 시스템, 프로파일링 툴 개발"
   github: "M-SE0K"
   github_activity: true
@@ -34,7 +37,7 @@
 - name_ko: "박현명"
   name_en: ""
   group: undergrad
-  email: "202412954@jbnu.ac.kr"
+  email: "cmsuY2EudW5iakA0NTkyMTQyMDI="
   interests: "LLM 응용 시스템"
   github: "comts224"
   github_activity: true
@@ -42,7 +45,7 @@
 - name_ko: "양현성"
   name_en: ""
   group: undergrad
-  email: "hyeonseongyang09@gmail.com"
+  email: "bW9jLmxpYW1nQDkwZ25heWdub2Vzbm9leWg="
   interests: "웹 엔진, LLM 응용 시스템"
   github: "makachanm"
   github_activity: true
@@ -50,7 +53,7 @@
 - name_ko: "김현준"
   name_en: ""
   group: undergrad
-  email: "hj011007@naver.com"
+  email: "bW9jLnJldmFuQDcwMDExMGpo"
   interests: "웹 엔진"
   github: "hyraxbyerax"
   github_activity: true
@@ -58,7 +61,7 @@
 - name_ko: "유인상"
   name_en: ""
   group: undergrad
-  email: "dkdls388@gmail.com"
+  email: "bW9jLmxpYW1nQDg4M3NsZGtk"
   interests: "웹 엔진"
   github: "Luca388"
   github_activity: true

@@ -1,11 +1,19 @@
 {% comment %}
   이메일 크롤링 방지용 컴포넌트 (JS 조립 방식).
-  HTML 소스에는 완성된 주소/mailto 링크가 존재하지 않으며,
-  페이지 로드 후 JS(_layouts/default.html)가 조립합니다.
+  HTML 소스에는 주소가 인코딩된 값(data-e) 하나로만 존재하며, 평문 주소나 mailto 링크가 없습니다.
+  페이지 로드 후 JS(_layouts/default.html)가 화면 표시용 글자만 만들고,
+  mailto 링크는 사용자가 마우스를 올리거나 포커스·터치했을 때 비로소 조립됩니다.
+
+  address 값은 YAML에 "뒤집은 뒤 base64" 로 인코딩해 저장합니다.
+    인코딩:  echo -n '주소' | rev | base64
+    확인:    echo -n '인코딩값' | base64 -d | rev
+  (실수로 평문 주소를 넣어도 링크는 동작하도록, 그 경우엔 뒤집은 값으로 내보냅니다.
+   다만 저장소 원문에 평문이 남으므로 반드시 인코딩해서 넣을 것.)
 
   사용법:
     {% include email.html address=site.pi.email %}                          ← 주소 자체를 링크 텍스트로 표시
     {% include email.html address=site.pi.email class="btn" label="문의" %} ← 커스텀 버튼/문구
 {% endcomment %}
-{%- assign _p = include.address | split: "@" -%}
-<a class="eml{% if include.class %} {{ include.class }}{% endif %}" data-u="{{ _p[0] }}" data-d="{{ _p[1] }}">{{ include.label }}</a>
+{%- assign _e = include.address | strip -%}
+{%- if _e contains "@" -%}{%- assign _e = _e | split: "" | reverse | join: "" -%}{%- endif -%}
+<a class="eml{% if include.class %} {{ include.class }}{% endif %}" data-e="{{ _e }}" role="link" tabindex="0">{{ include.label }}</a>

@@ -29,6 +29,9 @@ body {
 }
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
+/* 이메일 링크: href 는 사용자 동작 후에 붙고, @ 는 DOM 텍스트가 아닌 CSS로 그린다 (크롤링 방지) */
+.eml { cursor: pointer; }
+.eml-at::before { content: "@"; }
 img { max-width: 100%; display: block; }
 
 .container { max-width: var(--maxw); margin: 0 auto; padding: 0 24px; }
