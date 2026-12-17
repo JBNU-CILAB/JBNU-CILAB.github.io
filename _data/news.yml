@@ -9,6 +9,20 @@
 # - attachment_label: 첨부 링크에 표시할 문구 (선택 — 기본값 "첨부 보기")
 
 - year: 2026
+  date: "2026.12"
+  badge: "📢 학회"
+  text: "권순범, 권민석, 박현명, 양현성, 김현준, 유인상 학생 한국소프트웨어종합학술대회(KSC 2026) 참석"
+  note: "학생 전원 논문 발표"
+
+- year: 2026
+  date: "2026.12"
+  badge: "🏆 수상"
+  text: "양현성, 유인상 학생, 2026년 컴퓨터인공지능학부 인공지능(AI) 프로젝트 발표회 우수상 수상"
+  note: "주제: 오디오 Transcribe 및 Vision 인식을 이용한 영상 컷편집 자동화 에이전트 구축"
+  attachment: /assets/img/awards/aiproject2026-excellence-prize.jpg
+  attachment_label: "상장 보기"
+
+- year: 2026
   date: "2026.07–08"
   badge: "💼 인턴"
   text: "권순범, 권민석 학생 아이언디바이스 인턴십 수행"
